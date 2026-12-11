@@ -1,0 +1,6 @@
+* text=auto eol=crlf
+
+# Binaerformate IMMER hier eintragen - auf die NUL-Heuristik ist kein Verlass.
+*.png binary
+*.zip binary
+*.exe binary
